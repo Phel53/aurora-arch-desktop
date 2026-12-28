@@ -1,0 +1,12 @@
+{
+  "uuid": "aurora-bar@phel",
+  "name": "Aurora Glass Bar & Music Pill",
+  "description": "Transparent floating-pill top bar, translucent dark-glass notification center, minimal MPRIS music controller, and dynamic song-based color theming for Arch Linux GNOME.",
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1
+}
